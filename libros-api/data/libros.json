@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "titulo": "Cien años de soledad",
+    "autor": "Gabriel García Márquez",
+    "anio": 1967
+  },
+  {
+    "id": 2,
+    "titulo": "Ficciones",
+    "autor": "Jorge Luis Borges",
+    "anio": 1944
+  },
+  {
+    "id": 3,
+    "titulo": "La casa de los espíritus",
+    "autor": "Isabel Allende",
+    "anio": 1982
+  },
+  {
+    "id": 4,
+    "titulo": "mi niña bonita",
+    "autor": "nicolas urbina",
+    "anio": 2026
+  },
+  {
+    "id": 5,
+    "titulo": "mi dulce princesa",
+    "autor": "nicolas urbina",
+    "anio": 2027
+  },
+  {
+    "id": 6,
+    "titulo": "me siento en las nubes",
+    "autor": "cristian aliaga",
+    "anio": 2028
+  },
+  {
+    "id": 7,
+    "titulo": "hola bb",
+    "autor": "daddy ",
+    "anio": 2026
+  },
+  {
+    "id": 8,
+    "titulo": "hola papa",
+    "autor": "daddy ",
+    "anio": 2026
+  }
+
+]
